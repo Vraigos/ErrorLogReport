@@ -1,0 +1,18 @@
+[Print] [14:48:08] Your Executor is: Delta
+[Print] [14:48:08] Current Place ID: 17625359962
+[Print] [14:48:08] Current place ID not in list, scanning subplaces...
+[Print] [14:48:09] Game not in supported list, loading Universal script
+[Print] [14:48:09] Filename: Darahub-Universal.lua
+[Print] [14:48:09] 📥 Downloading: Darahub-Universal.lua
+[Print] [14:48:09] ✓ Download completed in 139.99 ms
+[Print] [14:48:09] ✓ Saved to temp: Darahub-UniversalTemp1796125689.lua
+[Print] [14:48:09] ✓ Saved: Darahub-Universal.lua
+[Print] [14:48:09] 🗑️ Deleted temp file
+[Print] [14:48:09] Loading Universal Script...
+[Error] [14:48:42] ✗ Universal Script failed to load: Players is not a valid member of DataModel "Ugc"
+[Print] [14:48:42] === DaraHub initialization FAILED after 34.41 s ===
+[Warn] [14:48:42] Error: Players is not a valid member of DataModel "Ugc"
+[Print] [14:48:42] --- Error Stack ---
+[Error] [14:48:42] [14:48:42] Script Execution: Failed to execute: Players is not a valid member of DataModel "Ugc"
+[Print] [14:48:43] Something is wrong with the script!
+[Print] [14:48:43] Please check the error above and report it on Telegram.
