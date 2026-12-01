@@ -1,0 +1,15 @@
+[Print] [17:21:28] Your Executor is: Delta
+[Print] [17:21:28] Current Place ID: 9872472334
+[Print] [17:21:28] Detected Script Name:Evade
+[Print] [17:21:28] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [17:21:28] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [17:21:28] ✓ Download completed in 122.92 ms
+[Print] [17:21:28] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [17:21:28] Loading Evade...
+[Error] [17:21:35] ✗ Evade failed to load: HttpError: ConnectFail
+[Print] [17:21:35] === DaraHub initialization FAILED after 7.16 s ===
+[Warn] [17:21:35] Error: HttpError: ConnectFail
+[Print] [17:21:35] --- Error Stack ---
+[Error] [17:21:35] [17:21:35] Script Execution: Failed to execute: HttpError: ConnectFail
+[Print] [17:21:35] Something is wrong with the script!
+[Print] [17:21:35] Please check the error above and report it on Telegram.
