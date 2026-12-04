@@ -1,0 +1,15 @@
+[Print] [22:26:47] Your Executor is: Arceus X
+[Print] [22:26:47] Current Place ID: 9872472334
+[Print] [22:26:47] Detected Script Name:Evade
+[Print] [22:26:47] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [22:26:47] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [22:26:49] ✓ Download completed in 2.76 s
+[Print] [22:26:49] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [22:26:50] Loading Evade...
+[Error] [22:27:12] ✗ Evade failed to load: HTTP transport error: SSL_connect failed with error -308: error state on socket
+[Print] [22:27:12] === DaraHub initialization FAILED after 25.40 s ===
+[Warn] [22:27:12] Error: HTTP transport error: SSL_connect failed with error -308: error state on socket
+[Print] [22:27:12] --- Error Stack ---
+[Error] [22:27:12] [22:27:12] Script Execution: Failed to execute: HTTP transport error: SSL_connect failed with error -308: error state on socket
+[Print] [22:27:12] Something is wrong with the script!
+[Print] [22:27:12] Please check the error above and report it on Telegram.
