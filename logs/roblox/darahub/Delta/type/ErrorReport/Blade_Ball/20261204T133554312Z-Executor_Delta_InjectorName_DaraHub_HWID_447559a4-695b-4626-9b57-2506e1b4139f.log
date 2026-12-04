@@ -1,0 +1,15 @@
+[Print] [19:05:16] Your Executor is: Delta
+[Print] [19:05:16] Current Place ID: 13772394625
+[Print] [19:05:17] Detected Script Name:Blade Ball
+[Print] [19:05:19] Detected Filename:Darahub-BladeBall.lua
+[Print] [19:05:19] 📥 Downloading: Darahub-BladeBall.lua
+[Print] [19:05:22] ✓ Download completed in 2.67 s
+[Print] [19:05:22] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [19:05:22] Loading Blade Ball...
+[Error] [19:05:48] ✗ Blade Ball failed to load: [string "fVvPGEOgXOSekUzJbBje"]:3379: attempt to index nil with 'Create'
+[Print] [19:05:49] === DaraHub initialization FAILED after 32.29 s ===
+[Warn] [19:05:52] Error: [string "fVvPGEOgXOSekUzJbBje"]:3379: attempt to index nil with 'Create'
+[Print] [19:05:52] --- Error Stack ---
+[Error] [19:05:52] [19:05:48] Script Execution: Failed to execute: [string "fVvPGEOgXOSekUzJbBje"]:3379: attempt to index nil with 'Create'
+[Print] [19:05:52] Something is wrong with the script!
+[Print] [19:05:52] Please check the error above and report it on Telegram.
