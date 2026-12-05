@@ -1,0 +1,71 @@
+[Print] [23:49:48] Your Executor is: Solara
+[Print] [23:49:48] Current Place ID: 9872472334
+[Print] [23:49:48] Detected Script Name:Evade
+[Print] [23:49:48] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [23:49:48] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Warn] [23:49:48] ⚠ Fetch attempt 1 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 2s
+[Warn] [23:49:50] 🔄 Retry attempt 1/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:49:50] ⚠ Fetch attempt 2 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 4s
+[Warn] [23:49:54] 🔄 Retry attempt 2/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:49:54] ⚠ Fetch attempt 3 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 8s
+[Warn] [23:50:02] 🔄 Retry attempt 3/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:50:02] ⚠ Fetch attempt 4 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 16s
+[Warn] [23:50:18] 🔄 Retry attempt 4/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:50:18] ⚠ Fetch attempt 5 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:50:48] 🔄 Retry attempt 5/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:50:48] ⚠ Fetch attempt 6 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:51:18] 🔄 Retry attempt 6/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:51:18] ⚠ Fetch attempt 7 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:51:49] 🔄 Retry attempt 7/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:51:49] ⚠ Fetch attempt 8 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:52:19] 🔄 Retry attempt 8/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:52:19] ⚠ Fetch attempt 9 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:52:49] 🔄 Retry attempt 9/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:52:49] ⚠ Fetch attempt 10 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:53:19] 🔄 Retry attempt 10/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:53:19] ⚠ Fetch attempt 11 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:53:49] 🔄 Retry attempt 11/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:53:49] ⚠ Fetch attempt 12 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:54:19] 🔄 Retry attempt 12/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:54:19] ⚠ Fetch attempt 13 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:54:49] 🔄 Retry attempt 13/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:54:49] ⚠ Fetch attempt 14 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:55:19] 🔄 Retry attempt 14/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:55:19] ⚠ Fetch attempt 15 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:55:49] 🔄 Retry attempt 15/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:55:49] ⚠ Fetch attempt 16 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:56:19] 🔄 Retry attempt 16/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:56:19] ⚠ Fetch attempt 17 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:56:49] 🔄 Retry attempt 17/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:56:49] ⚠ Fetch attempt 18 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:57:19] 🔄 Retry attempt 18/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [23:57:19] ⚠ Fetch attempt 19 failed: Game:HttpGetAsync is only available in non-networked DMs, retrying in 30s
+[Warn] [23:57:49] 🔄 Retry attempt 19/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Error] [23:57:49] ✗ Download failed after 8.01 m: Failed after 20 retries (took 8.01 m): Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] ✗ No local copy of DaraHub-Evade-Overhaul.lua
+[Warn] [23:57:49] Fetch error: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [23:57:49] === DaraHub initialization FAILED after 8.01 m ===
+[Warn] [23:57:49] Error: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [23:57:49] --- Error Stack ---
+[Warn] [23:57:49] [23:50:18] HTTP Request: Fetch attempt 5 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:50:48] HTTP Request: Fetch attempt 6 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:51:18] HTTP Request: Fetch attempt 7 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:51:49] HTTP Request: Fetch attempt 8 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:52:19] HTTP Request: Fetch attempt 9 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:52:49] HTTP Request: Fetch attempt 10 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:53:19] HTTP Request: Fetch attempt 11 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:53:49] HTTP Request: Fetch attempt 12 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:54:19] HTTP Request: Fetch attempt 13 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:54:49] HTTP Request: Fetch attempt 14 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:55:19] HTTP Request: Fetch attempt 15 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:55:49] HTTP Request: Fetch attempt 16 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:56:19] HTTP Request: Fetch attempt 17 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:56:49] HTTP Request: Fetch attempt 18 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:57:19] HTTP Request: Fetch attempt 19 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:57:49] HTTP Request: Fetch attempt 20 failed: Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:57:49] HTTP Request: Failed after 20 retries (took 8.01 m): Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:57:49] Download: Download failed: Failed after 20 retries (took 8.01 m): Game:HttpGetAsync is only available in non-networked DMs
+[Warn] [23:57:49] [23:57:49] Local Load: No local copy of DaraHub-Evade-Overhaul.lua
+[Warn] [23:57:49] [23:57:49] Download/Validation: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [23:57:49] Something is wrong with the script!
+[Print] [23:57:49] Please check the error above and report it on Telegram.
