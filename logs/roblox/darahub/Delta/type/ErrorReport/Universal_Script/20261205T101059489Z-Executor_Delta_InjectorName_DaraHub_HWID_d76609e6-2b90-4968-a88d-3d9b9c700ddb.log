@@ -1,0 +1,18 @@
+[Print] [17:10:49] Your Executor is: Delta
+[Print] [17:10:49] Current Place ID: 8839087061
+[Print] [17:10:49] Current place ID not in list, scanning subplaces...
+[Print] [17:10:50] Game not in supported list, loading Universal script
+[Print] [17:10:50] Filename: Darahub-Universal.lua
+[Print] [17:10:50] 📥 Downloading: Darahub-Universal.lua
+[Print] [17:10:50] ✓ Download completed in 169.27 ms
+[Print] [17:10:50] ✓ Saved to temp: Darahub-UniversalTemp1796465450.lua
+[Print] [17:10:50] ✓ Updated: Darahub-Universal.lua
+[Print] [17:10:50] 🗑️ Deleted temp file
+[Print] [17:10:51] Loading Universal Script...
+[Error] [17:10:57] ✗ Universal Script failed to load: HttpError: ConnectFail
+[Print] [17:10:57] === DaraHub initialization FAILED after 8.27 s ===
+[Warn] [17:10:57] Error: HttpError: ConnectFail
+[Print] [17:10:57] --- Error Stack ---
+[Error] [17:10:57] [17:10:57] Script Execution: Failed to execute: HttpError: ConnectFail
+[Print] [17:10:58] Something is wrong with the script!
+[Print] [17:10:58] Please check the error above and report it on Telegram.
