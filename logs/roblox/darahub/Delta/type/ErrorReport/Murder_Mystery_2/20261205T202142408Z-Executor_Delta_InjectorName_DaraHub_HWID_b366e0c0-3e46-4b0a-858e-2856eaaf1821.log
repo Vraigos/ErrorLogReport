@@ -1,0 +1,17 @@
+[Print] [17:21:29] Your Executor is: Delta
+[Print] [17:21:29] Current Place ID: 142823291
+[Print] [17:21:29] Detected Script Name:Murder Mystery 2
+[Print] [17:21:29] Detected Filename:DaraHub-MM2.lua
+[Print] [17:21:29] 📥 Downloading: DaraHub-MM2.lua
+[Print] [17:21:30] ✓ Download completed in 253.15 ms
+[Print] [17:21:30] ✓ Saved to temp: DaraHub-MM2Temp1796502090.lua
+[Print] [17:21:30] ✓ Updated: DaraHub-MM2.lua
+[Print] [17:21:30] 🗑️ Deleted temp file
+[Print] [17:21:30] Loading Murder Mystery 2...
+[Error] [17:21:37] ✗ Murder Mystery 2 failed to load: [string "sRazNTspPaxImbVmsbfg"]:1061: attempt to index nil with 'Create'
+[Print] [17:21:37] === DaraHub initialization FAILED after 7.95 s ===
+[Warn] [17:21:37] Error: [string "sRazNTspPaxImbVmsbfg"]:1061: attempt to index nil with 'Create'
+[Print] [17:21:37] --- Error Stack ---
+[Error] [17:21:37] [17:21:37] Script Execution: Failed to execute: [string "sRazNTspPaxImbVmsbfg"]:1061: attempt to index nil with 'Create'
+[Print] [17:21:37] Something is wrong with the script!
+[Print] [17:21:37] Please check the error above and report it on Telegram.
