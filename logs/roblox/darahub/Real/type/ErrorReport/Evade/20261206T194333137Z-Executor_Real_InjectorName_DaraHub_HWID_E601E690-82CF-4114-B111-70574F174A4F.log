@@ -1,0 +1,15 @@
+[Print] [20:43:34] Your Executor is: Real
+[Print] [20:43:34] Current Place ID: 9872472334
+[Print] [20:43:34] Detected Script Name:Evade
+[Print] [20:43:34] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [20:43:34] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [20:43:34] ✓ Download completed in 228.97 ms
+[Print] [20:43:34] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [20:43:34] Loading Evade...
+[Error] [20:43:35] ✗ Evade failed to load: loadstring:12659: attempt to index nil with 'UserId'
+[Print] [20:43:35] === DaraHub initialization FAILED after 1.28 s ===
+[Warn] [20:43:35] Error: loadstring:12659: attempt to index nil with 'UserId'
+[Print] [20:43:35] --- Error Stack ---
+[Error] [20:43:35] [20:43:35] Script Execution: Failed to execute: loadstring:12659: attempt to index nil with 'UserId'
+[Print] [20:43:35] Something is wrong with the script!
+[Print] [20:43:35] Please check the error above and report it on Telegram.
