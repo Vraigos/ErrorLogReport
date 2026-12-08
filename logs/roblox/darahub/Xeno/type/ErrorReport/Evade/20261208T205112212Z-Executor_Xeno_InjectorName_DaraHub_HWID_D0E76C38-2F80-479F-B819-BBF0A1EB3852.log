@@ -1,0 +1,15 @@
+[Print] [16:50:54] Your Executor is: Xeno
+[Print] [16:50:54] Current Place ID: 9872472334
+[Print] [16:50:54] Detected Script Name:Evade
+[Print] [16:50:54] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [16:50:54] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [16:50:54] ✓ Download completed in 133.53 ms
+[Print] [16:50:56] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [16:50:56] Loading Evade...
+[Error] [16:51:12] ✗ Evade failed to load: Requested module experienced an error while loading
+[Print] [16:51:13] === DaraHub initialization FAILED after 18.85 s ===
+[Warn] [16:51:13] Error: Requested module experienced an error while loading
+[Print] [16:51:13] --- Error Stack ---
+[Error] [16:51:13] [16:51:12] Script Execution: Failed to execute: Requested module experienced an error while loading
+[Print] [16:51:13] Something is wrong with the script!
+[Print] [16:51:13] Please check the error above and report it on Telegram.
