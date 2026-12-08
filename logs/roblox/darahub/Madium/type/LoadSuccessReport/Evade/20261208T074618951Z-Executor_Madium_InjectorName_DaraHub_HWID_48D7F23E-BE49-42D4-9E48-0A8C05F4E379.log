@@ -1,0 +1,12 @@
+[Print] [23:45:54] Your Executor is: Madium
+[Print] [23:45:54] Current Place ID: 99214917572799
+[Print] [23:45:54] Current place ID not in list, scanning subplaces...
+[Print] [23:45:55] Found matching subplace: Evade (ID: 9872472334)
+[Print] [23:45:55] Detected Script Name:Evade
+[Print] [23:45:55] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [23:45:55] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [23:45:55] ✓ Download completed in 149.28 ms
+[Print] [23:45:55] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1796715955.lua
+[Print] [23:45:55] ✓ Saved: DaraHub-Evade-Overhaul.lua
+[Print] [23:45:55] 🗑️ Deleted temp file
+[Print] [23:45:55] Loading Evade...
