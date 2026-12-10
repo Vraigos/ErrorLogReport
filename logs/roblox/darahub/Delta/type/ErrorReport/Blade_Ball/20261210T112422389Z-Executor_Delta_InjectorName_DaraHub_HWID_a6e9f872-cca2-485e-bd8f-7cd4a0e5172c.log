@@ -1,0 +1,15 @@
+[Print] [08:24:01] Your Executor is: Delta
+[Print] [08:24:01] Current Place ID: 13772394625
+[Print] [08:24:01] Detected Script Name:Blade Ball
+[Print] [08:24:01] Detected Filename:Darahub-BladeBall.lua
+[Print] [08:24:01] 📥 Downloading: Darahub-BladeBall.lua
+[Print] [08:24:02] ✓ Download completed in 420.31 ms
+[Print] [08:24:04] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [08:24:04] Loading Blade Ball...
+[Error] [08:24:21] ✗ Blade Ball failed to load: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [08:24:21] === DaraHub initialization FAILED after 20.02 s ===
+[Warn] [08:24:21] Error: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [08:24:21] --- Error Stack ---
+[Error] [08:24:21] [08:24:21] Script Execution: Failed to execute: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [08:24:21] Something is wrong with the script!
+[Print] [08:24:21] Please check the error above and report it on Telegram.
