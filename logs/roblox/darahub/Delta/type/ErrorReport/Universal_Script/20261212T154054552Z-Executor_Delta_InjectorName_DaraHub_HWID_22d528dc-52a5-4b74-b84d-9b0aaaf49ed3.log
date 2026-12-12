@@ -1,0 +1,16 @@
+[Print] [23:38:50] Your Executor is: Delta
+[Print] [23:38:50] Current Place ID: 84640130995225
+[Print] [23:38:50] Current place ID not in list, scanning subplaces...
+[Print] [23:38:50] Game not in supported list, loading Universal script
+[Print] [23:38:50] Filename: Darahub-Universal.lua
+[Print] [23:38:50] 📥 Downloading: Darahub-Universal.lua
+[Print] [23:38:51] ✓ Download completed in 147.05 ms
+[Print] [23:38:51] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [23:38:51] Loading Universal Script...
+[Error] [23:40:54] ✗ Universal Script failed to load: HttpError: Timedout
+[Print] [23:40:54] === DaraHub initialization FAILED after 2.06 m ===
+[Warn] [23:40:54] Error: HttpError: Timedout
+[Print] [23:40:54] --- Error Stack ---
+[Error] [23:40:54] [23:40:54] Script Execution: Failed to execute: HttpError: Timedout
+[Print] [23:40:54] Something is wrong with the script!
+[Print] [23:40:54] Please check the error above and report it on Telegram.
