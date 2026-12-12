@@ -1,0 +1,15 @@
+[Print] [15:36:31] Your Executor is: Delta
+[Print] [15:36:31] Current Place ID: 9872472334
+[Print] [15:36:31] Detected Script Name:Evade
+[Print] [15:36:31] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [15:36:31] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [15:36:31] ✓ Download completed in 194.36 ms
+[Print] [15:36:31] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [15:36:31] Loading Evade...
+[Error] [15:36:33] ✗ Evade failed to load: HttpError: NetFail
+[Print] [15:36:33] === DaraHub initialization FAILED after 1.86 s ===
+[Warn] [15:36:33] Error: HttpError: NetFail
+[Print] [15:36:33] --- Error Stack ---
+[Error] [15:36:33] [15:36:33] Script Execution: Failed to execute: HttpError: NetFail
+[Print] [15:36:33] Something is wrong with the script!
+[Print] [15:36:33] Please check the error above and report it on Telegram.
