@@ -1,0 +1,17 @@
+[Print] [21:51:39] Your Executor is: Delta
+[Print] [21:51:39] Current Place ID: 9872472334
+[Print] [21:51:39] Detected Script Name:Evade
+[Print] [21:51:39] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [21:51:39] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [21:51:39] ✓ Download completed in 123.65 ms
+[Print] [21:51:40] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1797169900.lua
+[Print] [21:51:40] ✓ Saved: DaraHub-Evade-Overhaul.lua
+[Print] [21:51:40] 🗑️ Deleted temp file
+[Print] [21:51:40] Loading Evade...
+[Error] [21:51:45] ✗ Evade failed to load: [string "bQOVUCHaOLDUVQdMrvRo"]:88: attempt to call a boolean value
+[Print] [21:51:45] === DaraHub initialization FAILED after 5.29 s ===
+[Warn] [21:51:45] Error: [string "bQOVUCHaOLDUVQdMrvRo"]:88: attempt to call a boolean value
+[Print] [21:51:45] --- Error Stack ---
+[Error] [21:51:45] [21:51:45] Script Execution: Failed to execute: [string "bQOVUCHaOLDUVQdMrvRo"]:88: attempt to call a boolean value
+[Print] [21:51:45] Something is wrong with the script!
+[Print] [21:51:45] Please check the error above and report it on Telegram.
