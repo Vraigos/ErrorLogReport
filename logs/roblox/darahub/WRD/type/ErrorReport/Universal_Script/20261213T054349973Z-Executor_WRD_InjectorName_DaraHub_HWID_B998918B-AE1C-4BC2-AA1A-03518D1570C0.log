@@ -1,0 +1,18 @@
+[Print] [02:43:41] Your Executor is: WRD
+[Print] [02:43:41] Current Place ID: 133927229860262
+[Print] [02:43:41] Current place ID not in list, scanning subplaces...
+[Print] [02:43:42] Game not in supported list, loading Universal script
+[Print] [02:43:42] Filename: Darahub-Universal.lua
+[Print] [02:43:42] 📥 Downloading: Darahub-Universal.lua
+[Print] [02:43:42] ✓ Download completed in 245.95 ms
+[Print] [02:43:43] ✓ Saved to temp: Darahub-UniversalTemp1797140622.lua
+[Print] [02:43:43] ✓ Saved: Darahub-Universal.lua
+[Print] [02:43:43] 🗑️ Deleted temp file
+[Print] [02:43:43] Loading Universal Script...
+[Error] [02:43:49] ✗ Universal Script failed to load: CoreGui.17648.Loadstring.loadstring_441202:14885: create_directory: El sistema no puede encontrar la ruta especificada.: "WindUI/Darahub/Universal"
+[Print] [02:43:49] === DaraHub initialization FAILED after 8.30 s ===
+[Warn] [02:43:49] Error: CoreGui.17648.Loadstring.loadstring_441202:14885: create_directory: El sistema no puede encontrar la ruta especificada.: "WindUI/Darahub/Universal"
+[Print] [02:43:50] --- Error Stack ---
+[Error] [02:43:50] [02:43:49] Script Execution: Failed to execute: CoreGui.17648.Loadstring.loadstring_441202:14885: create_directory: El sistema no puede encontrar la ruta especificada.: "WindUI/Darahub/Universal"
+[Print] [02:43:50] Something is wrong with the script!
+[Print] [02:43:50] Please check the error above and report it on Telegram.
