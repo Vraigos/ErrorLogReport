@@ -1,0 +1,15 @@
+[Print] [10:56:18] Your Executor is: Delta
+[Print] [10:56:18] Current Place ID: 9872472334
+[Print] [10:56:18] Detected Script Name:Evade
+[Print] [10:56:18] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [10:56:18] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [10:56:19] ✓ Download completed in 202.56 ms
+[Print] [10:56:19] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [10:56:19] Loading Evade...
+[Error] [10:56:49] ✗ Evade failed to load: Frame is not a valid member of ImageButton "ImageButton"
+[Print] [10:56:49] === DaraHub initialization FAILED after 30.69 s ===
+[Warn] [10:56:49] Error: Frame is not a valid member of ImageButton "ImageButton"
+[Print] [10:56:49] --- Error Stack ---
+[Error] [10:56:49] [10:56:49] Script Execution: Failed to execute: Frame is not a valid member of ImageButton "ImageButton"
+[Print] [10:56:50] Something is wrong with the script!
+[Print] [10:56:50] Please check the error above and report it on Telegram.
