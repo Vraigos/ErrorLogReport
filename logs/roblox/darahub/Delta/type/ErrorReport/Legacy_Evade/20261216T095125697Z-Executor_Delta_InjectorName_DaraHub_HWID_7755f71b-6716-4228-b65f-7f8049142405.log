@@ -1,0 +1,17 @@
+[Print] [09:51:11] Your Executor is: Delta
+[Print] [09:51:11] Current Place ID: 96537472072550
+[Print] [09:51:11] Detected Script Name:Legacy Evade
+[Print] [09:51:11] Detected Filename:DaraHub-Evade-Legacy.lua
+[Print] [09:51:11] 📥 Downloading: DaraHub-Evade-Legacy.lua
+[Print] [09:51:11] ✓ Download completed in 77.47 ms
+[Print] [09:51:11] ✓ Saved to temp: DaraHub-Evade-LegacyTemp1797414671.lua
+[Print] [09:51:11] ✓ Updated: DaraHub-Evade-Legacy.lua
+[Print] [09:51:11] 🗑️ Deleted temp file
+[Print] [09:51:11] Loading Legacy Evade...
+[Error] [09:51:25] ✗ Legacy Evade failed to load: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [09:51:25] === DaraHub initialization FAILED after 0:13 ===
+[Warn] [09:51:25] Error: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [09:51:25] --- Error Stack ---
+[Error] [09:51:25] [09:51:25] Script Execution: Failed to execute: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [09:51:25] Something is wrong with the script!
+[Print] [09:51:25] Please check the error above and report it on Telegram.
