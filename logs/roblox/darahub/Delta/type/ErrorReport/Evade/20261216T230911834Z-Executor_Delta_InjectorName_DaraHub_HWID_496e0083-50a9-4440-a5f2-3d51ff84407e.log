@@ -1,0 +1,15 @@
+[Print] [07:08:54] Your Executor is: Delta
+[Print] [07:08:54] Current Place ID: 9872472334
+[Print] [07:08:54] Detected Script Name:Evade
+[Print] [07:08:54] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [07:08:54] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [07:08:55] ✓ Download completed in 275.00 ms
+[Print] [07:08:55] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [07:08:55] Loading Evade...
+[Error] [07:09:09] ✗ Evade failed to load: ServerStatsItem is not a valid member of StatsItem "Stats.Network"
+[Print] [07:09:09] === DaraHub initialization FAILED after 15.48 s ===
+[Warn] [07:09:10] Error: ServerStatsItem is not a valid member of StatsItem "Stats.Network"
+[Print] [07:09:10] --- Error Stack ---
+[Error] [07:09:10] [07:09:09] Script Execution: Failed to execute: ServerStatsItem is not a valid member of StatsItem "Stats.Network"
+[Print] [07:09:10] Something is wrong with the script!
+[Print] [07:09:10] Please check the error above and report it on Telegram.
