@@ -1,0 +1,18 @@
+[Print] [21:45:28] Your Executor is: Delta
+[Print] [21:45:28] Current Place ID: 92528719214375
+[Print] [21:45:28] Current place ID not in list, scanning subplaces...
+[Print] [21:45:29] Game not in supported list, loading Universal script
+[Print] [21:45:29] Filename: Darahub-Universal.lua
+[Print] [21:45:29] 📥 Downloading: Darahub-Universal.lua
+[Print] [21:45:29] ✓ Download completed in 47.80 ms
+[Print] [21:45:29] ✓ Saved to temp: Darahub-UniversalTemp1797651929.lua
+[Print] [21:45:29] ✓ Updated: Darahub-Universal.lua
+[Print] [21:45:29] 🗑️ Deleted temp file
+[Print] [21:45:29] Loading Universal Script...
+[Error] [21:45:30] ✗ Universal Script failed to load: HTTP 404
+[Print] [21:45:30] === DaraHub initialization FAILED after 1.60 s ===
+[Warn] [21:45:30] Error: HTTP 404
+[Print] [21:45:30] --- Error Stack ---
+[Error] [21:45:30] [21:45:30] Script Execution: Failed to execute: HTTP 404
+[Print] [21:45:30] Something is wrong with the script!
+[Print] [21:45:30] Please check the error above and report it on Telegram.
