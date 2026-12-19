@@ -1,0 +1,15 @@
+[Print] [10:27:21] Your Executor is: Silicate
+[Print] [10:27:21] Current Place ID: 9872472334
+[Print] [10:27:21] Detected Script Name:Evade
+[Print] [10:27:21] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [10:27:21] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [10:27:21] ✓ Download completed in 142.35 ms
+[Print] [10:27:21] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [10:27:21] Loading Evade...
+[Error] [10:27:24] ✗ Evade failed to load: [string "return function(Tabs)..."]:516: invalid argument #1 to 'loadstring' (string expected, got nil)
+[Print] [10:27:24] === DaraHub initialization FAILED after 2.96 s ===
+[Warn] [10:27:24] Error: [string "return function(Tabs)..."]:516: invalid argument #1 to 'loadstring' (string expected, got nil)
+[Print] [10:27:24] --- Error Stack ---
+[Error] [10:27:24] [10:27:24] Script Execution: Failed to execute: [string "return function(Tabs)..."]:516: invalid argument #1 to 'loadstring' (string expected, got nil)
+[Print] [10:27:24] Something is wrong with the script!
+[Print] [10:27:24] Please check the error above and report it on Telegram.
