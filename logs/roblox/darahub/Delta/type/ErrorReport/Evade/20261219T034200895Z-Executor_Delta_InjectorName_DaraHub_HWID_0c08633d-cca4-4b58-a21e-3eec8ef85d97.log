@@ -1,0 +1,17 @@
+[Print] [10:41:54] Your Executor is: Delta
+[Print] [10:41:54] Current Place ID: 9872472334
+[Print] [10:41:54] Detected Script Name:Evade
+[Print] [10:41:54] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [10:41:55] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [10:41:55] ✓ Download completed in 130.81 ms
+[Print] [10:41:55] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1797651715.lua
+[Print] [10:41:56] ✓ Updated: DaraHub-Evade-Overhaul.lua
+[Print] [10:41:56] 🗑️ Deleted temp file
+[Print] [10:41:56] Loading Evade...
+[Error] [10:41:58] ✗ Evade failed to load: HTTP 404
+[Print] [10:41:58] === DaraHub initialization FAILED after 4.00 s ===
+[Warn] [10:41:58] Error: HTTP 404
+[Print] [10:41:59] --- Error Stack ---
+[Error] [10:41:59] [10:41:58] Script Execution: Failed to execute: HTTP 404
+[Print] [10:41:59] Something is wrong with the script!
+[Print] [10:41:59] Please check the error above and report it on Telegram.
