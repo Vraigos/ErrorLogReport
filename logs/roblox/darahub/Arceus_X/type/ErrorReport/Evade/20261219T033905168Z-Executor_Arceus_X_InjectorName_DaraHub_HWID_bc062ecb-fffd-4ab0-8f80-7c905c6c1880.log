@@ -1,0 +1,17 @@
+[Print] [00:39:01] Your Executor is: Arceus X
+[Print] [00:39:01] Current Place ID: 9872472334
+[Print] [00:39:01] Detected Script Name:Evade
+[Print] [00:39:01] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [00:39:01] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [00:39:01] ✓ Download completed in 176.68 ms
+[Print] [00:39:02] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1797651541.lua
+[Print] [00:39:02] ✓ Updated: DaraHub-Evade-Overhaul.lua
+[Print] [00:39:02] 🗑️ Deleted temp file
+[Print] [00:39:02] Loading Evade...
+[Error] [00:39:04] ✗ Evade failed to load: HTTP Error Code: 404 Reason: Not Found
+[Print] [00:39:04] === DaraHub initialization FAILED after 3.52 s ===
+[Warn] [00:39:04] Error: HTTP Error Code: 404 Reason: Not Found
+[Print] [00:39:04] --- Error Stack ---
+[Error] [00:39:04] [00:39:04] Script Execution: Failed to execute: HTTP Error Code: 404 Reason: Not Found
+[Print] [00:39:04] Something is wrong with the script!
+[Print] [00:39:04] Please check the error above and report it on Telegram.
