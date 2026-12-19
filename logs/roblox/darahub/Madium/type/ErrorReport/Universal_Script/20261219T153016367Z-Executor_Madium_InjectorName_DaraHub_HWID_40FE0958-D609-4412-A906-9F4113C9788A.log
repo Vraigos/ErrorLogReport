@@ -1,0 +1,18 @@
+[Print] [18:30:06] Your Executor is: Madium
+[Print] [18:30:06] Current Place ID: 99577878024350
+[Print] [18:30:06] Current place ID not in list, scanning subplaces...
+[Print] [18:30:07] Game not in supported list, loading Universal script
+[Print] [18:30:07] Filename: Darahub-Universal.lua
+[Print] [18:30:07] 📥 Downloading: Darahub-Universal.lua
+[Print] [18:30:08] ✓ Download completed in 530.51 ms
+[Print] [18:30:08] ✓ Saved to temp: Darahub-UniversalTemp1797694208.lua
+[Print] [18:30:08] ✓ Updated: Darahub-Universal.lua
+[Print] [18:30:08] 🗑️ Deleted temp file
+[Print] [18:30:08] Loading Universal Script...
+[Error] [18:30:16] ✗ Universal Script failed to load: Function ServiceProvider.GetService is not allowed for simulation callbacks
+[Print] [18:30:16] === DaraHub initialization FAILED after 9.63 s ===
+[Warn] [18:30:16] Error: Function ServiceProvider.GetService is not allowed for simulation callbacks
+[Print] [18:30:16] --- Error Stack ---
+[Error] [18:30:16] [18:30:16] Script Execution: Failed to execute: Function ServiceProvider.GetService is not allowed for simulation callbacks
+[Print] [18:30:16] Something is wrong with the script!
+[Print] [18:30:16] Please check the error above and report it on Telegram.
