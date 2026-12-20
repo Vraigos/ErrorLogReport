@@ -1,0 +1,16 @@
+[Print] [19:22:32] Your Executor is: Delta
+[Print] [19:22:32] Current Place ID: 121864768012064
+[Print] [19:22:32] Current place ID not in list, scanning subplaces...
+[Print] [19:22:32] Game not in supported list, loading Universal script
+[Print] [19:22:32] Filename: Darahub-Universal.lua
+[Print] [19:22:33] 📥 Downloading: Darahub-Universal.lua
+[Print] [19:22:33] ✓ Download completed in 160.13 ms
+[Print] [19:22:33] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [19:22:33] Loading Universal Script...
+[Error] [19:22:56] ✗ Universal Script failed to load: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [19:22:56] === DaraHub initialization FAILED after 24.65 s ===
+[Warn] [19:22:56] Error: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [19:22:57] --- Error Stack ---
+[Error] [19:22:57] [19:22:56] Script Execution: Failed to execute: Frame is not a valid member of ImageLabel "ImageLabel"
+[Print] [19:22:57] Something is wrong with the script!
+[Print] [19:22:57] Please check the error above and report it on Telegram.
