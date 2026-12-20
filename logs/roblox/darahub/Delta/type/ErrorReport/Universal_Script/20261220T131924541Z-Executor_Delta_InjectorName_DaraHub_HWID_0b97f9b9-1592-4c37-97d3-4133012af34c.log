@@ -1,0 +1,18 @@
+[Print] [21:19:09] Your Executor is: Delta
+[Print] [21:19:09] Current Place ID: 93978595733734
+[Print] [21:19:10] Current place ID not in list, scanning subplaces...
+[Print] [21:19:10] Game not in supported list, loading Universal script
+[Print] [21:19:10] Filename: Darahub-Universal.lua
+[Print] [21:19:10] 📥 Downloading: Darahub-Universal.lua
+[Print] [21:19:11] ✓ Download completed in 179.10 ms
+[Print] [21:19:11] ✓ Saved to temp: Darahub-UniversalTemp1797772751.lua
+[Print] [21:19:11] ✓ Updated: Darahub-Universal.lua
+[Print] [21:19:11] 🗑️ Deleted temp file
+[Print] [21:19:11] Loading Universal Script...
+[Error] [21:19:23] ✗ Universal Script failed to load: [string "TGpyCWhSZquODOWnPsat"]:2267: attempt to index nil with 'Create'
+[Print] [21:19:23] === DaraHub initialization FAILED after 14.26 s ===
+[Warn] [21:19:23] Error: [string "TGpyCWhSZquODOWnPsat"]:2267: attempt to index nil with 'Create'
+[Print] [21:19:23] --- Error Stack ---
+[Error] [21:19:23] [21:19:23] Script Execution: Failed to execute: [string "TGpyCWhSZquODOWnPsat"]:2267: attempt to index nil with 'Create'
+[Print] [21:19:23] Something is wrong with the script!
+[Print] [21:19:24] Please check the error above and report it on Telegram.
