@@ -1,0 +1,17 @@
+[Print] [22:44:53] Your Executor is: Delta
+[Print] [22:44:53] Current Place ID: 99214917572799
+[Print] [22:44:53] Current place ID not in list, scanning subplaces...
+[Print] [22:44:55] Found matching subplace: 🎄Evade🎁 (ID: 9872472334)
+[Print] [22:44:55] Detected Script Name:Evade
+[Print] [22:44:55] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [22:44:55] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [22:44:55] ✓ Download completed in 191.67 ms
+[Print] [22:44:55] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [22:44:55] Loading Evade...
+[Error] [22:45:25] ✗ Evade failed to load: Frame is not a valid member of ImageButton "ImageButton"
+[Print] [22:45:25] === DaraHub initialization FAILED after 31.58 s ===
+[Warn] [22:45:26] Error: Frame is not a valid member of ImageButton "ImageButton"
+[Print] [22:45:26] --- Error Stack ---
+[Error] [22:45:27] [22:45:25] Script Execution: Failed to execute: Frame is not a valid member of ImageButton "ImageButton"
+[Print] [22:45:27] Something is wrong with the script!
+[Print] [22:45:27] Please check the error above and report it on Telegram.
