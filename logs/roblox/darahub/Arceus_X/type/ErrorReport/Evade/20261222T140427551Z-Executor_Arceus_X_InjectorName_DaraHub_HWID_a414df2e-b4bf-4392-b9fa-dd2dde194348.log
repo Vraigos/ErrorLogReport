@@ -1,0 +1,15 @@
+[Print] [11:04:22] Your Executor is: Arceus X
+[Print] [11:04:22] Current Place ID: 9872472334
+[Print] [11:04:22] Detected Script Name:Evade
+[Print] [11:04:22] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [11:04:22] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [11:04:23] ✓ Download completed in 375.06 ms
+[Print] [11:04:23] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [11:04:23] Loading Evade...
+[Error] [11:04:26] ✗ Evade failed to load: HTTP transport error: SSL read: fatal I/O error in TLS layer, errno 104
+[Print] [11:04:26] === DaraHub initialization FAILED after 3.40 s ===
+[Warn] [11:04:26] Error: HTTP transport error: SSL read: fatal I/O error in TLS layer, errno 104
+[Print] [11:04:26] --- Error Stack ---
+[Error] [11:04:26] [11:04:26] Script Execution: Failed to execute: HTTP transport error: SSL read: fatal I/O error in TLS layer, errno 104
+[Print] [11:04:26] Something is wrong with the script!
+[Print] [11:04:26] Please check the error above and report it on Telegram.
