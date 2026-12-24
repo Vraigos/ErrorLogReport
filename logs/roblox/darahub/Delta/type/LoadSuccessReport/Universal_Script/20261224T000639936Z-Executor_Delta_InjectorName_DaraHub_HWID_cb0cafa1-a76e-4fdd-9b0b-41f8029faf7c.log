@@ -1,0 +1,11 @@
+[Print] [00:06:19] Your Executor is: Delta
+[Print] [00:06:19] Current Place ID: 123238318158798
+[Print] [00:06:19] Current place ID not in list, scanning subplaces...
+[Print] [00:06:19] Game not in supported list, loading Universal script
+[Print] [00:06:19] Filename: Darahub-Universal.lua
+[Print] [00:06:19] 📥 Downloading: Darahub-Universal.lua
+[Print] [00:06:19] ✓ Download completed in 62.57 ms
+[Print] [00:06:20] ✓ Saved to temp: Darahub-UniversalTemp1798070779.lua
+[Print] [00:06:20] ✓ Updated: Darahub-Universal.lua
+[Print] [00:06:20] 🗑️ Deleted temp file
+[Print] [00:06:20] Loading Universal Script...
