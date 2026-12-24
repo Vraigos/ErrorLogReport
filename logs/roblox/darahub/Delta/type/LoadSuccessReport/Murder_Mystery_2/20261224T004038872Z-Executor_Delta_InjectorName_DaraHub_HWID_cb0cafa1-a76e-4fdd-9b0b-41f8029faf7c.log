@@ -1,0 +1,12 @@
+[Print] [00:40:04] Your Executor is: Delta
+[Print] [00:40:04] Current Place ID: 80469437126309
+[Print] [00:40:04] Current place ID not in list, scanning subplaces...
+[Print] [00:40:07] Found matching subplace: Murder Mystery 2 (ID: 142823291)
+[Print] [00:40:07] Detected Script Name:Murder Mystery 2
+[Print] [00:40:07] Detected Filename:DaraHub-MM2.lua
+[Print] [00:40:07] 📥 Downloading: DaraHub-MM2.lua
+[Print] [00:40:08] ✓ Download completed in 96.19 ms
+[Print] [00:40:09] ✓ Saved to temp: DaraHub-MM2Temp1798072808.lua
+[Print] [00:40:10] ✓ Updated: DaraHub-MM2.lua
+[Print] [00:40:10] 🗑️ Deleted temp file
+[Print] [00:40:10] Loading Murder Mystery 2...
