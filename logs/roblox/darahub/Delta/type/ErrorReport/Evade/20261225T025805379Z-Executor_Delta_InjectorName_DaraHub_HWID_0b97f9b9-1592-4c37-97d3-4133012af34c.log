@@ -1,0 +1,17 @@
+[Print] [10:57:51] Your Executor is: Delta
+[Print] [10:57:51] Current Place ID: 9872472334
+[Print] [10:57:51] Detected Script Name:Evade
+[Print] [10:57:51] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [10:57:51] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [10:57:51] ✓ Download completed in 184.47 ms
+[Print] [10:57:52] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1798167472.lua
+[Print] [10:57:52] ✓ Updated: DaraHub-Evade-Overhaul.lua
+[Print] [10:57:52] 🗑️ Deleted temp file
+[Print] [10:57:52] Loading Evade...
+[Error] [10:58:04] ✗ Evade failed to load: [string "jPKwajvSztALzGgpPjMY"]:2815: attempt to index nil with 'Space'
+[Print] [10:58:04] === DaraHub initialization FAILED after 12.57 s ===
+[Warn] [10:58:04] Error: [string "jPKwajvSztALzGgpPjMY"]:2815: attempt to index nil with 'Space'
+[Print] [10:58:04] --- Error Stack ---
+[Error] [10:58:04] [10:58:04] Script Execution: Failed to execute: [string "jPKwajvSztALzGgpPjMY"]:2815: attempt to index nil with 'Space'
+[Print] [10:58:04] Something is wrong with the script!
+[Print] [10:58:04] Please check the error above and report it on Telegram.
