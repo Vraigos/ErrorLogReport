@@ -1,0 +1,19 @@
+[Print] [11:04:24] Your Executor is: Delta
+[Print] [11:04:24] Current Place ID: 99214917572799
+[Print] [11:04:24] Current place ID not in list, scanning subplaces...
+[Print] [11:04:25] Found matching subplace: [🎅GAMEPASS RETURN]🎄Evade🎁 (ID: 9872472334)
+[Print] [11:04:25] Detected Script Name:Evade
+[Print] [11:04:25] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [11:04:25] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [11:04:25] ✓ Download completed in 132.60 ms
+[Print] [11:04:25] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1798167865.lua
+[Print] [11:04:26] ✓ Updated: DaraHub-Evade-Overhaul.lua
+[Print] [11:04:26] 🗑️ Deleted temp file
+[Print] [11:04:26] Loading Evade...
+[Error] [11:04:31] ✗ Evade failed to load: [string "wHdKyKMDNclImGkptOfP"]:2815: attempt to index nil with 'Space'
+[Print] [11:04:31] === DaraHub initialization FAILED after 7.14 s ===
+[Warn] [11:04:31] Error: [string "wHdKyKMDNclImGkptOfP"]:2815: attempt to index nil with 'Space'
+[Print] [11:04:31] --- Error Stack ---
+[Error] [11:04:31] [11:04:31] Script Execution: Failed to execute: [string "wHdKyKMDNclImGkptOfP"]:2815: attempt to index nil with 'Space'
+[Print] [11:04:31] Something is wrong with the script!
+[Print] [11:04:32] Please check the error above and report it on Telegram.
