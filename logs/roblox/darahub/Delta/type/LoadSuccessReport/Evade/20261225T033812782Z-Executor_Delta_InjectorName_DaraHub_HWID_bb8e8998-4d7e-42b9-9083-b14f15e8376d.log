@@ -1,0 +1,12 @@
+[Print] [09:07:42] Your Executor is: Delta
+[Print] [09:07:42] Current Place ID: 10324346056
+[Print] [09:07:42] Current place ID not in list, scanning subplaces...
+[Print] [09:07:43] Found matching subplace: [🎅GAMEPASS RETURN]🎄Evade🎁 (ID: 9872472334)
+[Print] [09:07:43] Detected Script Name:Evade
+[Print] [09:07:43] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [09:07:43] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [09:07:43] ✓ Download completed in 395.62 ms
+[Print] [09:07:44] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1798169864.lua
+[Print] [09:07:44] ✓ Updated: DaraHub-Evade-Overhaul.lua
+[Print] [09:07:44] 🗑️ Deleted temp file
+[Print] [09:07:44] Loading Evade...
