@@ -1,0 +1,15 @@
+[Print] [20:56:06] Your Executor is: Arceus X
+[Print] [20:56:06] Current Place ID: 9872472334
+[Print] [20:56:06] Detected Script Name:Evade
+[Print] [20:56:06] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [20:56:06] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [20:56:06] ✓ Download completed in 285.41 ms
+[Print] [20:56:06] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [20:56:06] Loading Evade...
+[Error] [20:56:14] ✗ Evade failed to load: :2815: attempt to index nil with 'Space'
+[Print] [20:56:14] === DaraHub initialization FAILED after 8.78 s ===
+[Warn] [20:56:14] Error: :2815: attempt to index nil with 'Space'
+[Print] [20:56:14] --- Error Stack ---
+[Error] [20:56:14] [20:56:14] Script Execution: Failed to execute: :2815: attempt to index nil with 'Space'
+[Print] [20:56:14] Something is wrong with the script!
+[Print] [20:56:14] Please check the error above and report it on Telegram.
