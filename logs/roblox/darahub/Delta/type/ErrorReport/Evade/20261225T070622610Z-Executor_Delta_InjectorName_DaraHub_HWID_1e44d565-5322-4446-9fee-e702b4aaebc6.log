@@ -1,0 +1,17 @@
+[Print] [15:06:16] Your Executor is: Delta
+[Print] [15:06:16] Current Place ID: 99214917572799
+[Print] [15:06:16] Current place ID not in list, scanning subplaces...
+[Print] [15:06:17] Found matching subplace: [🎅GAMEPASS RETURN]🎄Evade🎁 (ID: 9872472334)
+[Print] [15:06:17] Detected Script Name:Evade
+[Print] [15:06:18] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [15:06:18] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [15:06:18] ✓ Download completed in 265.29 ms
+[Print] [15:06:19] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [15:06:19] Loading Evade...
+[Error] [15:06:22] ✗ Evade failed to load: HTTP 503
+[Print] [15:06:22] === DaraHub initialization FAILED after 5.57 s ===
+[Warn] [15:06:22] Error: HTTP 503
+[Print] [15:06:22] --- Error Stack ---
+[Error] [15:06:22] [15:06:22] Script Execution: Failed to execute: HTTP 503
+[Print] [15:06:22] Something is wrong with the script!
+[Print] [15:06:22] Please check the error above and report it on Telegram.
