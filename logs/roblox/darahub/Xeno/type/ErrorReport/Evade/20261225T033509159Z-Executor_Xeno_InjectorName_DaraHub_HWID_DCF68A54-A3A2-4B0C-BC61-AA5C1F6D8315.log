@@ -1,0 +1,17 @@
+[Print] [22:35:05] Your Executor is: Xeno
+[Print] [22:35:05] Current Place ID: 10808838353
+[Print] [22:35:05] Current place ID not in list, scanning subplaces...
+[Print] [22:35:05] Found matching subplace: [🎅GAMEPASS RETURN]🎄Evade🎁 (ID: 9872472334)
+[Print] [22:35:05] Detected Script Name:Evade
+[Print] [22:35:05] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [22:35:05] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [22:35:05] ✓ Download completed in 105.30 ms
+[Print] [22:35:06] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [22:35:06] Loading Evade...
+[Error] [22:35:08] ✗ Evade failed to load: Requested module experienced an error while loading
+[Print] [22:35:08] === DaraHub initialization FAILED after 3.19 s ===
+[Warn] [22:35:08] Error: Requested module experienced an error while loading
+[Print] [22:35:08] --- Error Stack ---
+[Error] [22:35:08] [22:35:08] Script Execution: Failed to execute: Requested module experienced an error while loading
+[Print] [22:35:08] Something is wrong with the script!
+[Print] [22:35:08] Please check the error above and report it on Telegram.
