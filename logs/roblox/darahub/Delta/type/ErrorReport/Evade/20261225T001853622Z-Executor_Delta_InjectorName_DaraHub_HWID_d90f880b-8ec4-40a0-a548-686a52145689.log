@@ -1,0 +1,15 @@
+[Print] [00:18:49] Your Executor is: Delta
+[Print] [00:18:49] Current Place ID: 9872472334
+[Print] [00:18:49] Detected Script Name:Evade
+[Print] [00:18:49] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [00:18:49] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [00:18:50] ✓ Download completed in 84.57 ms
+[Print] [00:18:50] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [00:18:50] Loading Evade...
+[Error] [00:18:53] ✗ Evade failed to load: HttpError: DnsResolve
+[Print] [00:18:53] === DaraHub initialization FAILED after 3.60 s ===
+[Warn] [00:18:53] Error: HttpError: DnsResolve
+[Print] [00:18:53] --- Error Stack ---
+[Error] [00:18:53] [00:18:53] Script Execution: Failed to execute: HttpError: DnsResolve
+[Print] [00:18:53] Something is wrong with the script!
+[Print] [00:18:53] Please check the error above and report it on Telegram.
