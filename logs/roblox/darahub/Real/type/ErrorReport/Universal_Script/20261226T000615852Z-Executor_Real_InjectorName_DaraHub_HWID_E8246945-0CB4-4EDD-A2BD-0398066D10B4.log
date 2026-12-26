@@ -1,0 +1,18 @@
+[Print] [19:06:08] Your Executor is: Real
+[Print] [19:06:08] Current Place ID: 130739873848552
+[Print] [19:06:08] Current place ID not in list, scanning subplaces...
+[Print] [19:06:09] Game not in supported list, loading Universal script
+[Print] [19:06:09] Filename: Darahub-Universal.lua
+[Print] [19:06:09] 📥 Downloading: Darahub-Universal.lua
+[Print] [19:06:09] ✓ Download completed in 148.06 ms
+[Print] [19:06:09] ✓ Saved to temp: Darahub-UniversalTemp1798243569.lua
+[Print] [19:06:09] ✓ Saved: Darahub-Universal.lua
+[Print] [19:06:09] 🗑️ Deleted temp file
+[Print] [19:06:09] Loading Universal Script...
+[Error] [19:06:15] ✗ Universal Script failed to load: ServerStatsItem is not a valid member of StatsItem "Stats.Network"
+[Print] [19:06:15] === DaraHub initialization FAILED after 6.92 s ===
+[Warn] [19:06:15] Error: ServerStatsItem is not a valid member of StatsItem "Stats.Network"
+[Print] [19:06:15] --- Error Stack ---
+[Error] [19:06:15] [19:06:15] Script Execution: Failed to execute: ServerStatsItem is not a valid member of StatsItem "Stats.Network"
+[Print] [19:06:15] Something is wrong with the script!
+[Print] [19:06:15] Please check the error above and report it on Telegram.
