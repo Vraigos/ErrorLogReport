@@ -1,0 +1,22 @@
+[Print] [05:21:38] Your Executor is: Delta
+[Print] [05:21:38] Current Place ID: 123974602339071
+[Print] [05:22:38] Current place ID not in list, scanning subplaces...
+[Print] [05:22:39] Game not in supported list, loading Universal script
+[Print] [05:22:39] Filename: Darahub-Universal.lua
+[Print] [05:22:39] 📥 Downloading: Darahub-Universal.lua
+[Warn] [05:24:09] ⚠ Fetch attempt 1 failed: HttpError: Timedout, retrying in 2s
+[Warn] [05:24:11] 🔄 Retry attempt 1/2 for: https://darahu.xyz/api/script/Darahub-Universal.lua
+[Error] [05:25:11] ✗ Download failed after 2.53 m: Failed after 2 retries (took 2.03 m): HttpError: Timedout
+[Warn] [05:25:11] ✗ No local copy of Darahub-Universal.lua
+[Warn] [05:25:11] Fetch error: No local copy of Darahub-Universal.lua
+[Print] [05:25:11] === DaraHub initialization FAILED after 3.55 m ===
+[Warn] [05:25:11] Error: No local copy of Darahub-Universal.lua
+[Print] [05:25:11] --- Error Stack ---
+[Warn] [05:25:11] [05:24:09] HTTP Request: Fetch attempt 1 failed: HttpError: Timedout
+[Warn] [05:25:11] [05:25:11] HTTP Request: Fetch attempt 2 failed: HttpError: Timedout
+[Warn] [05:25:11] [05:25:11] HTTP Request: Failed after 2 retries (took 2.03 m): HttpError: Timedout
+[Warn] [05:25:11] [05:25:11] Download: Download failed: Failed after 2 retries (took 2.03 m): HttpError: Timedout
+[Warn] [05:25:11] [05:25:11] Local Load: No local copy of Darahub-Universal.lua
+[Warn] [05:25:11] [05:25:11] Download/Validation: No local copy of Darahub-Universal.lua
+[Print] [05:25:11] Something is wrong with the script!
+[Print] [05:25:11] Please check the error above and report it on Telegram.
