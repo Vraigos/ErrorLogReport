@@ -1,0 +1,18 @@
+[Print] [05:31:23] Your Executor is: Delta
+[Print] [05:31:23] Current Place ID: 123974602339071
+[Print] [05:31:55] Current place ID not in list, scanning subplaces...
+[Print] [05:31:55] Game not in supported list, loading Universal script
+[Print] [05:31:55] Filename: Darahub-Universal.lua
+[Print] [05:31:55] 📥 Downloading: Darahub-Universal.lua
+[Error] [05:32:25] ✗ Download failed after 30.01 s: Failed after 0 retries (took 0.00 ms): nil
+[Warn] [05:32:25] ✗ No local copy of Darahub-Universal.lua
+[Warn] [05:32:25] Fetch error: No local copy of Darahub-Universal.lua
+[Print] [05:32:25] === DaraHub initialization FAILED after 1.03 m ===
+[Warn] [05:32:25] Error: No local copy of Darahub-Universal.lua
+[Print] [05:32:25] --- Error Stack ---
+[Warn] [05:32:25] [05:32:25] HTTP Request: Failed after 0 retries (took 0.00 ms): nil
+[Warn] [05:32:25] [05:32:25] Download: Download failed: Failed after 0 retries (took 0.00 ms): nil
+[Warn] [05:32:25] [05:32:25] Local Load: No local copy of Darahub-Universal.lua
+[Warn] [05:32:26] [05:32:25] Download/Validation: No local copy of Darahub-Universal.lua
+[Print] [05:32:26] Something is wrong with the script!
+[Print] [05:32:26] Please check the error above and report it on Telegram.
