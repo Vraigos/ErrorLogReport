@@ -1,0 +1,17 @@
+[Print] [05:50:35] Your Executor is: Delta
+[Print] [05:50:35] Current Place ID: 9872472334
+[Print] [05:50:35] Detected Script Name:Evade
+[Print] [05:50:35] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [05:50:35] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [05:50:35] ✓ Download completed in 50.32 ms
+[Print] [05:50:35] ✓ Saved to temp: DaraHub-Evade-OverhaulTemp1798379435.lua
+[Print] [05:50:35] ✓ Updated: DaraHub-Evade-Overhaul.lua
+[Print] [05:50:35] 🗑️ Deleted temp file
+[Print] [05:50:35] Loading Evade...
+[Error] [05:50:37] ✗ Evade failed to load: HTTP 503
+[Print] [05:50:37] === DaraHub initialization FAILED after 1.83 s ===
+[Warn] [05:50:37] Error: HTTP 503
+[Print] [05:50:37] --- Error Stack ---
+[Error] [05:50:37] [05:50:37] Script Execution: Failed to execute: HTTP 503
+[Print] [05:50:37] Something is wrong with the script!
+[Print] [05:50:37] Please check the error above and report it on Telegram.
