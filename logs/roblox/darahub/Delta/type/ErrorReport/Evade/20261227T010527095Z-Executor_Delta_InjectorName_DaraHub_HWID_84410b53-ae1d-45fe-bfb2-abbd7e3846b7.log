@@ -1,0 +1,15 @@
+[Print] [04:05:18] Your Executor is: Delta
+[Print] [04:05:18] Current Place ID: 9872472334
+[Print] [04:05:18] Detected Script Name:Evade
+[Print] [04:05:18] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [04:05:18] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [04:05:18] ✓ Download completed in 206.97 ms
+[Print] [04:05:18] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [04:05:18] Loading Evade...
+[Error] [04:05:26] ✗ Evade failed to load: [string "oPhkXHnuZOzScrmIPwDS"]:5770: attempt to index nil with 'Create'
+[Print] [04:05:26] === DaraHub initialization FAILED after 8.45 s ===
+[Warn] [04:05:26] Error: [string "oPhkXHnuZOzScrmIPwDS"]:5770: attempt to index nil with 'Create'
+[Print] [04:05:26] --- Error Stack ---
+[Error] [04:05:26] [04:05:26] Script Execution: Failed to execute: [string "oPhkXHnuZOzScrmIPwDS"]:5770: attempt to index nil with 'Create'
+[Print] [04:05:26] Something is wrong with the script!
+[Print] [04:05:26] Please check the error above and report it on Telegram.
