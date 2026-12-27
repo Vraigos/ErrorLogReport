@@ -1,0 +1,31 @@
+[Print] [13:16:26] Your Executor is: Delta
+[Print] [13:16:26] Current Place ID: 9872472334
+[Print] [13:16:26] Detected Script Name:Evade
+[Print] [13:16:26] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [13:16:26] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Warn] [13:17:26] ⚠ Fetch attempt 1 failed: HttpError: Timedout, retrying in 2s
+[Warn] [13:17:28] 🔄 Retry attempt 1/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [13:18:28] ⚠ Fetch attempt 2 failed: HttpError: Timedout, retrying in 4s
+[Warn] [13:18:32] 🔄 Retry attempt 2/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [13:19:32] ⚠ Fetch attempt 3 failed: HttpError: Timedout, retrying in 8s
+[Warn] [13:19:40] 🔄 Retry attempt 3/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [13:20:40] ⚠ Fetch attempt 4 failed: HttpError: Timedout, retrying in 16s
+[Warn] [13:20:56] 🔄 Retry attempt 4/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Warn] [13:21:56] ⚠ Fetch attempt 5 failed: HttpError: Timedout, retrying in 30s
+[Warn] [13:22:26] 🔄 Retry attempt 5/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Print] [13:23:15] ✓ Retry successful on attempt 5 (took 48.61 s)
+[Print] [13:23:15] ✓ Download completed in 6.81 m
+[Print] [13:23:15] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [13:23:15] Loading Evade...
+[Error] [13:24:16] ✗ Evade failed to load: HttpError: Timedout
+[Print] [13:24:16] === DaraHub initialization FAILED after 7.83 m ===
+[Warn] [13:24:16] Error: HttpError: Timedout
+[Print] [13:24:16] --- Error Stack ---
+[Warn] [13:24:16] [13:17:26] HTTP Request: Fetch attempt 1 failed: HttpError: Timedout
+[Warn] [13:24:16] [13:18:28] HTTP Request: Fetch attempt 2 failed: HttpError: Timedout
+[Warn] [13:24:16] [13:19:32] HTTP Request: Fetch attempt 3 failed: HttpError: Timedout
+[Warn] [13:24:16] [13:20:40] HTTP Request: Fetch attempt 4 failed: HttpError: Timedout
+[Warn] [13:24:16] [13:21:56] HTTP Request: Fetch attempt 5 failed: HttpError: Timedout
+[Error] [13:24:16] [13:24:16] Script Execution: Failed to execute: HttpError: Timedout
+[Print] [13:24:16] Something is wrong with the script!
+[Print] [13:24:16] Please check the error above and report it on Telegram.
