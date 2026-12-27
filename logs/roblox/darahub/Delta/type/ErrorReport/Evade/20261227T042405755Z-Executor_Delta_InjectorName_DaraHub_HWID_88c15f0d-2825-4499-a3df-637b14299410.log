@@ -1,0 +1,19 @@
+[Print] [12:21:11] Your Executor is: Delta
+[Print] [12:21:11] Current Place ID: 9872472334
+[Print] [12:21:11] Detected Script Name:Evade
+[Print] [12:21:11] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [12:21:11] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Warn] [12:22:11] ⚠ Fetch attempt 1 failed: HttpError: Timedout, retrying in 2s
+[Warn] [12:22:14] 🔄 Retry attempt 1/20 for: https://darahub.xyz/api/script/DaraHub-Evade-Overhaul.lua
+[Print] [12:23:03] ✓ Retry successful on attempt 1 (took 49.32 s)
+[Print] [12:23:03] ✓ Download completed in 1.86 m
+[Print] [12:23:03] ✓ No update Found, Please wait while the script is Loading from local file
+[Print] [12:23:03] Loading Evade...
+[Error] [12:24:04] ✗ Evade failed to load: HttpError: Timedout
+[Print] [12:24:04] === DaraHub initialization FAILED after 2.88 m ===
+[Warn] [12:24:04] Error: HttpError: Timedout
+[Print] [12:24:04] --- Error Stack ---
+[Warn] [12:24:04] [12:22:11] HTTP Request: Fetch attempt 1 failed: HttpError: Timedout
+[Error] [12:24:04] [12:24:04] Script Execution: Failed to execute: HttpError: Timedout
+[Print] [12:24:04] Something is wrong with the script!
+[Print] [12:24:04] Please check the error above and report it on Telegram.
