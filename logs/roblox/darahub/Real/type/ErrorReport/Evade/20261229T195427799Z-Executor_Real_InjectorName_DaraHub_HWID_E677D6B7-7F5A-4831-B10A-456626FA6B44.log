@@ -1,0 +1,15 @@
+[Print] [14:54:10] Your Executor is: Real
+[Print] [14:54:10] Current Place ID: 9872472334
+[Print] [14:54:10] Detected Script Name:Evade
+[Print] [14:54:10] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [14:54:10] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [14:54:10] ✓ Download completed in 283.56 ms
+[Print] [14:54:11] ⏭ No update Found, Please wait while the script is Loading from local file
+[Print] [14:54:11] Loading Evade...
+[Error] [14:54:27] ✗ Evade failed to load: ImageLabel is not a valid member of Frame "Frame"
+[Print] [14:54:27] === DaraHub initialization FAILED after 17.64 s ===
+[Warn] [14:54:27] Error: ImageLabel is not a valid member of Frame "Frame"
+[Print] [14:54:27] --- Error Stack ---
+[Error] [14:54:27] [14:54:27] Script Execution: Failed to execute: ImageLabel is not a valid member of Frame "Frame"
+[Print] [14:54:27] Something is wrong with the script!
+[Print] [14:54:27] Please check the error above and report it on Telegram.
