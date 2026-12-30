@@ -1,0 +1,11 @@
+[Print] [14:26:20] Your Executor is: Delta
+[Print] [14:26:20] Current Place ID: 11353528705
+[Print] [14:26:27] Current place ID not in list, scanning subplaces...
+[Print] [14:26:34] Found matching subplace: [🎅GAMEPASS RETURN]🎄Evade🎁 (ID: 9872472334)
+[Print] [14:26:34] Detected Script Name:Evade
+[Print] [14:26:34] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [14:26:34] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [14:26:40] ✓ Download completed in 6.06 s
+[Error] [14:26:40] ✗ Invalid syntax in downloaded file: [string "lroBLwlxorbLBagrOrxJ"]:354: [string "cVROankpgwiZVBKPegvS"]:7698: Expected '}' (to close '{' at line 7675), got ')'
+[Print] [14:26:40] ⏭ Loaded local copy: DaraHub-Evade-Overhaul.lua
+[Print] [14:26:40] Loading Evade...
