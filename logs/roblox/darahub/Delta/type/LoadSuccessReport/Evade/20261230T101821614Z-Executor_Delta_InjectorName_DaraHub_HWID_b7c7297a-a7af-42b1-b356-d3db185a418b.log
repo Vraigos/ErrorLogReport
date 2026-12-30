@@ -1,0 +1,11 @@
+[Print] [14:17:43] Your Executor is: Delta
+[Print] [14:17:43] Current Place ID: 11353528705
+[Print] [14:17:43] Current place ID not in list, scanning subplaces...
+[Print] [14:17:50] Found matching subplace: [🎅GAMEPASS RETURN]🎄Evade🎁 (ID: 9872472334)
+[Print] [14:17:50] Detected Script Name:Evade
+[Print] [14:17:50] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [14:17:50] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [14:17:56] ✓ Download completed in 6.01 s
+[Error] [14:17:56] ✗ Invalid syntax in downloaded file: [string "iwiueOJVePyjstwCUJvS"]:354: [string "ggdawSaBnHlNIfFPKnDO"]:7689: Expected ',' after table constructor element
+[Print] [14:17:56] ⏭ Loaded local copy: DaraHub-Evade-Overhaul.lua
+[Print] [14:17:56] Loading Evade...
