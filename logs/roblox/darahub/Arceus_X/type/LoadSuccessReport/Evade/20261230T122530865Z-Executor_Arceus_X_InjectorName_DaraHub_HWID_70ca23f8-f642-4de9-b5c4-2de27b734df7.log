@@ -1,0 +1,9 @@
+[Print] [20:24:51] Your Executor is: Arceus X
+[Print] [20:24:51] Current Place ID: 9872472334
+[Print] [20:24:52] Detected Script Name:Evade
+[Print] [20:24:52] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [20:24:52] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [20:24:52] ✓ Download completed in 304.89 ms
+[Error] [20:24:52] ✗ Invalid syntax in downloaded file: :354: :7698: Expected '}' (to close '{' at line 7675), got ')'
+[Print] [20:24:52] ⏭ Loaded local copy: DaraHub-Evade-Overhaul.lua
+[Print] [20:24:52] Loading Evade...
