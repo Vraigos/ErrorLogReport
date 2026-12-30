@@ -1,0 +1,17 @@
+[Print] [14:46:21] Your Executor is: Velocity
+[Print] [14:46:21] Current Place ID: 9872472334
+[Print] [14:46:21] Detected Script Name:Evade
+[Print] [14:46:21] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [14:46:21] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [14:46:21] ✓ Download completed in 243.64 ms
+[Error] [14:46:21] ✗ Invalid syntax in downloaded file: k5EpDDWg:354: VMmJQQCE:7689: Expected ',' after table constructor element
+[Warn] [14:46:21] ✗ No local copy of DaraHub-Evade-Overhaul.lua
+[Warn] [14:46:21] Fetch error: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [14:46:21] === DaraHub initialization FAILED after 492.63 ms ===
+[Warn] [14:46:21] Error: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [14:46:21] --- Error Stack ---
+[Error] [14:46:21] [14:46:21] Syntax Check: Invalid syntax in downloaded file: k5EpDDWg:354: VMmJQQCE:7689: Expected ',' after table constructor element
+[Warn] [14:46:21] [14:46:21] Local Load: No local copy of DaraHub-Evade-Overhaul.lua
+[Warn] [14:46:21] [14:46:21] Download/Validation: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [14:46:21] Something is wrong with the script!
+[Print] [14:46:21] Please check the error above and report it on Telegram.
