@@ -1,0 +1,17 @@
+[Print] [19:25:30] Your Executor is: Delta
+[Print] [19:25:30] Current Place ID: 9872472334
+[Print] [19:25:30] Detected Script Name:Evade
+[Print] [19:25:30] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [19:25:30] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [19:25:30] ✓ Download completed in 153.79 ms
+[Error] [19:25:30] ✗ Invalid syntax in downloaded file: [string "XxsuERfLoNfCBbjjBYun"]:354: [string "nSpNdbErWtprnCDwFfCU"]:7698: Expected '}' (to close '{' at line 7675), got ')'
+[Warn] [19:25:30] ✗ No local copy of DaraHub-Evade-Overhaul.lua
+[Warn] [19:25:30] Fetch error: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [19:25:30] === DaraHub initialization FAILED after 361.34 ms ===
+[Warn] [19:25:30] Error: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [19:25:30] --- Error Stack ---
+[Error] [19:25:30] [19:25:30] Syntax Check: Invalid syntax in downloaded file: [string "XxsuERfLoNfCBbjjBYun"]:354: [string "nSpNdbErWtprnCDwFfCU"]:7698: Expected '}' (to close '{' at line 7675), got ')'
+[Warn] [19:25:30] [19:25:30] Local Load: No local copy of DaraHub-Evade-Overhaul.lua
+[Warn] [19:25:30] [19:25:30] Download/Validation: No local copy of DaraHub-Evade-Overhaul.lua
+[Print] [19:25:30] Something is wrong with the script!
+[Print] [19:25:30] Please check the error above and report it on Telegram.
