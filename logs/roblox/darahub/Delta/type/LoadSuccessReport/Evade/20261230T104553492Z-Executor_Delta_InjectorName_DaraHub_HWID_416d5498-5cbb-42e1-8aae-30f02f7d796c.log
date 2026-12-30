@@ -1,0 +1,9 @@
+[Print] [17:45:04] Your Executor is: Delta
+[Print] [17:45:04] Current Place ID: 9872472334
+[Print] [17:45:05] Detected Script Name:Evade
+[Print] [17:45:05] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [17:45:05] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [17:45:05] ✓ Download completed in 453.12 ms
+[Error] [17:45:05] ✗ Invalid syntax in downloaded file: [string "IgOkzdGcocWmrSMJVzdM"]:354: [string "zunlIWxtnQuHIYvhFUik"]:7698: Expected '}' (to close '{' at line 7675), got ')'
+[Print] [17:45:05] ⏭ Loaded local copy: DaraHub-Evade-Overhaul.lua
+[Print] [17:45:05] Loading Evade...
