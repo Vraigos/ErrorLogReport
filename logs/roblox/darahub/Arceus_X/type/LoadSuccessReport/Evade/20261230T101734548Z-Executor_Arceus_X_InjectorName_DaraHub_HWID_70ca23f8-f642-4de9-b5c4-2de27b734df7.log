@@ -1,0 +1,9 @@
+[Print] [18:16:54] Your Executor is: Arceus X
+[Print] [18:16:54] Current Place ID: 9872472334
+[Print] [18:16:55] Detected Script Name:Evade
+[Print] [18:16:55] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [18:16:55] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [18:16:56] ✓ Download completed in 581.94 ms
+[Error] [18:16:56] ✗ Invalid syntax in downloaded file: :354: :7689: Expected ',' after table constructor element
+[Print] [18:16:56] ⏭ Loaded local copy: DaraHub-Evade-Overhaul.lua
+[Print] [18:16:56] Loading Evade...
