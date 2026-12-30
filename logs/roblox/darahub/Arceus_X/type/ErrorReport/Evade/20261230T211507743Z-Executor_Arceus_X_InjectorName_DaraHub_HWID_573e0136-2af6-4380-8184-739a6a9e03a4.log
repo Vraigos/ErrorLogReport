@@ -1,0 +1,15 @@
+[Print] [04:14:57] Your Executor is: Arceus X
+[Print] [04:14:57] Current Place ID: 9872472334
+[Print] [04:14:58] Detected Script Name:Evade
+[Print] [04:14:58] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [04:14:58] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [04:14:59] ✓ Download completed in 718.64 ms
+[Print] [04:14:59] ⏭ No update Found, Please wait while the script is Loading from local file
+[Print] [04:15:00] Loading Evade...
+[Error] [04:15:06] ✗ Evade failed to load: HTTP transport error: Could not resolve host: darahub.xyz
+[Print] [04:15:06] === DaraHub initialization FAILED after 8.71 s ===
+[Warn] [04:15:06] Error: HTTP transport error: Could not resolve host: darahub.xyz
+[Print] [04:15:06] --- Error Stack ---
+[Error] [04:15:06] [04:15:06] Script Execution: Failed to execute: HTTP transport error: Could not resolve host: darahub.xyz
+[Print] [04:15:06] Something is wrong with the script!
+[Print] [04:15:06] Please check the error above and report it on Telegram.
