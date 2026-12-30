@@ -1,0 +1,9 @@
+[Print] [02:52:50] Your Executor is: Delta
+[Print] [02:52:50] Current Place ID: 9872472334
+[Print] [02:52:51] Detected Script Name:Evade
+[Print] [02:52:51] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [02:52:51] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [02:52:52] ✓ Download completed in 1.31 s
+[Error] [02:52:52] ✗ Invalid syntax in downloaded file: [string "acIXguDTiaAlHZPuFoMD"]:354: [string "XzAGbzXCuEkvBtWcGCCs"]:7689: Expected ',' after table constructor element
+[Print] [02:52:52] ⏭ Loaded local copy: DaraHub-Evade-Overhaul.lua
+[Print] [02:52:52] Loading Evade...
