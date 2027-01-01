@@ -1,0 +1,16 @@
+[Print] [03:57:48] Your Executor is: Arceus X
+[Print] [03:57:48] Current Place ID: 9872472334
+[Print] [03:57:49] Detected Script Name:Evade
+[Print] [03:57:49] Detected Filename:DaraHub-Evade-Overhaul.lua
+[Print] [03:57:49] 📥 Downloading: DaraHub-Evade-Overhaul.lua
+[Print] [03:57:49] ✓ Download completed in 229.83 ms
+[Print] [03:57:49] ✓ Saved to temp: DaraHub-Evade-Overhaul.lua
+[Print] [03:57:49] ✓ Saved: DaraHub-Evade-Overhaul.lua
+[Print] [03:57:49] Loading Evade...
+[Error] [03:57:52] ✗ Evade failed to load: :76: attempt to call a boolean value
+[Print] [03:57:52] === DaraHub initialization FAILED after 3.15 s ===
+[Warn] [03:57:52] Error: :76: attempt to call a boolean value
+[Print] [03:57:52] --- Error Stack ---
+[Error] [03:57:52] [03:57:52] Script Execution: Failed to execute: :76: attempt to call a boolean value
+[Print] [03:57:52] Something is wrong with the script!
+[Print] [03:57:52] Please check the error above and report it on Telegram.
